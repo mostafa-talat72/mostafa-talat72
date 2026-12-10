@@ -1,67 +1,160 @@
+
 <h1 align="center">
-	Hi
-	<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-	, I'm Mostafa Talat
+  Hi 👋, I'm Mostafa Talat
 </h1>
 
-<h3 align="center">Mentor at ICPC Assiut Community, ECPC Finalist, and a Freelancer Software Enginerr.
+<h3 align="center">
+  Software Engineer | Java Backend Developer
 </h3>
 
-- 📫 How to reach me **mostafa.taal3t@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-	<a href="https://www.linkedin.com/in/mostafa-tal3t/" target="blank"><img align="center"
-			src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/LinkedIn_icon_circle.svg/800px-LinkedIn_icon_circle.svg.png"
-			alt="Mostafa_Taalat" height="40" width="40" /></a>
-	<a href="https://www.fiverr.com/mostafa_tal3t" target="blank"><img align="center"
-			src="https://cdn3.iconfinder.com/data/icons/logos-and-brands-adobe/512/129_Fiverr-512.png"
-			alt="Mostafa_Taalat" height="40" width="40" /></a>
-	<a href="https://www.upwork.com/freelancers/~0113389467ea34d5bb" target="blank"><img align="center"
-			src="https://cdn.iconscout.com/icon/free/png-256/upwork-3629131-3030271.png" alt="Mostafa_Taalat" height="40"
-			width="40" /></a>
-	<a href="https://www.hackerrank.com/Mostafa_Talat" target="blank"><img align="center"
-			src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg"
-			alt="Mostafa_Taalat" height="40" width="40" /></a>
-	<a href="https://leetcode.com/u/Mostafa_Tal3t/" target="blank"><img align="center"
-			src="https://upload.wikimedia.org/wikipedia/commons/0/0a/LeetCode_Logo_black_with_text.svg"
-			alt="Mostafa_Taalat" height="50" width="140" /></a>
+<p align="center">
+  Building backend applications with Java, Spring Boot, and Oracle.
+  <br/>
+  Competitive Programming Mentor at ICPC Assiut Community.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img
-			src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg"
-			alt="bootstrap" width="40" height="40" /> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"
-		rel="noreferrer"> <img
-			src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg"
-			alt="cplusplus" width="40" height="40" /> </a> <a href="https://www.w3schools.com/cs/" target="_blank"
-		rel="noreferrer"> <img
-			src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg"
-			alt="csharp" width="40" height="40" /> </a> <a href="https://www.w3schools.com/css/" target="_blank"
-		rel="noreferrer"> <img
-			src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"
-			alt="css3" width="40" height="40" /> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-		<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40" /> </a>
-	<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img
-			src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-			alt="html5" width="40" height="40" /> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java"
-			width="40" height="40" /> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
-		target="_blank" rel="noreferrer"> <img
-			src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-			alt="javascript" width="40" height="40" /> </a> <a href="https://www.mongodb.com/" target="_blank"
-		rel="noreferrer"> <img
-			src="https://www.pngkit.com/png/detail/383-3838914_mongo-db-design-mongodb-logo-mongodb.png" alt="mongodb"
-			width="50" height="40" /> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank"
-		rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql"
-			width="40" height="40" /> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img
-			src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"
-			alt="mysql" width="40" height="40" /> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
-			alt="nodejs" width="40" height="40" /> </a> <a href="https://www.python.org" target="_blank"
-		rel="noreferrer"> <img
-			src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
-			alt="python" width="40" height="40" /> </a> <a href="https://www.selenium.dev" target="_blank"
-		rel="noreferrer">
-		<img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40" /> </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mostafa-tal3t/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/mostafa-talat72" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.fiverr.com/mostafa_tal3t" target="_blank">
+    <img src="https://img.shields.io/badge/Fiverr-My_Profile-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" />
+  </a>
+  <a href="https://www.upwork.com/freelancers/~0113389467ea34d5bb" target="_blank">
+    <img src="https://img.shields.io/badge/Upwork-My_Profile-14A800?style=for-the-badge&logo=upwork&logoColor=white" />
+  </a>
+  <a href="mailto:mostafa.taal3t@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- Software Engineer focused on **Java Backend Development**.
+- Experienced in building RESTful APIs using **Java and Spring Boot**.
+- Working with **Spring Security, JWT, JPA, Hibernate, and Oracle Database**.
+- Familiar with workflow automation using **Camunda, Activiti, and BPMN 2.0**.
+- Competitive Programming Mentor at **ICPC Assiut Community**.
+- Solved **3,000+ programming problems** across online judges.
+- Interested in software architecture, backend engineering, and scalable applications.
+
+📫 Reach me at: **mostafa.taal3t@gmail.com**
+
+---
+
+### 🛠️ Languages and Technologies
+
+#### Backend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate" />
+</p>
+
+#### Databases
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=oracle,mysql,mongodb" />
+</p>
+
+#### Frontend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=angular,typescript,html,css,bootstrap,javascript" />
+</p>
+
+#### Tools & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,maven,postman,docker" />
+</p>
+
+#### Other Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,python,cs" />
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+#### Restaurant Management System
+
+- Built a full-stack restaurant management platform.
+- Developed a Spring Boot REST API with Spring Security and JWT.
+- Integrated Oracle Database and Spring Data JPA.
+- Built Angular customer and staff applications.
+- Implemented Camunda 8 workflow automation.
+
+#### Loan Request Workflow
+
+- Built an end-to-end loan processing workflow using Activiti.
+- Developed a Spring Boot API with JWT authentication.
+- Implemented BPMN 2.0 workflow automation.
+- Built an Angular application with role-based access control.
+
+#### E-Wallet Application
+
+- Developed a Java Web Application using Servlets, JSP, and JDBC.
+- Implemented wallet management, transfers, card payments, and ATM operations.
+- Applied secure authentication, OTP verification, and database transactions.
+
+#### Inventory Management System
+
+- Developed a Java EE application using Servlets, JSP, JDBC, and Oracle.
+- Implemented authentication, OTP verification, and CRUD operations.
+- Applied layered architecture and SOLID principles.
+
+---
+
+### 🏆 Competitive Programming Achievements
+
+- 🥇 **IEEEXtreme 2022:** Ranked 13th in Egypt and 420th globally among 14,600+ teams.
+- 🏆 **ICPC Assiut 2019:** Ranked 33rd among 50+ teams.
+- 🏆 **ICPC Upper Egypt 2021:** Ranked 7th.
+- 🏆 **ICPC Upper Egypt 2020:** Ranked 33rd.
+- 🏆 **ICPC Upper Egypt 2022:** Ranked 10th.
+- 🏆 **ECPC 2022:** Ranked 85th.
+- 💻 Solved **3,000+ problems** across online judges.
+
+---
+
+### 👨‍🏫 Community & Mentoring
+
+**Instructor & Mentor – ICPC Assiut Community**
+
+- Mentored university students in programming.
+- Taught programming fundamentals, data structures, and algorithms.
+- Helped students prepare for competitive programming contests.
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=mostafa-talat72&show_icons=true&theme=tokyonight&hide_border=true"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mostafa-talat72&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=mostafa-talat72&theme=tokyonight&hide_border=true"
+  />
+</p>
+
+---
+
+<p align="center">
+  <i>Always learning, building, and improving.</i>
 </p>
